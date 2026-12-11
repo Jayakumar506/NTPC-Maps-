@@ -1,0 +1,10 @@
+{
+  "description": "Explore NTPC Vizag blocks and facilities through photo carousels, with maps and directions to guide visitors from their location to each place.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
